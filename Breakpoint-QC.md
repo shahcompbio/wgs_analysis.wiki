@@ -68,20 +68,20 @@ fig, axes = plt.subplots(2, 1,  # init fig and axes
                          gridspec_kw={'height_ratios': [1, 5], 
                                       'hspace':0.5})  
 ax1, ax2 = axes
+ax2.set_xlim((start, end))  # customize your region of view before plotting
+ax2.set_ylim((-1, 6))
 
 general.add_cytobands_to_ax(ax1, chromosome, start, end,  # add cytobands to an Axes
                             'grch38', show_xaxis_tick_top=False) 
-svplots.plot_sv_on_ax(ax2, svs, chromosome=chromosome,  # add SV to an Axes
-                      no_sv_text=True,  # no SV annotations
-                      y_diff_factor=0.7  # SV base vertical bar will take up 70% of vertical space
-                     ) 
-cnvplots.plot_merged_remixt_cn(ax2, merged,  # add CN (major and minor) to an Axes
-                               chromosome=chromosome, start=start, end=end, 
-                               set_yaxis=False  # inherit the y-axis ticks of the current Axes
-                              )
+rearrangement.plot_sv_on_ax(ax2, svs, chromosome=chromosome,  # add SV to an Axes
+                            no_sv_text=True,  # no SV annotations
+                            y_diff_factor=0.7  # SV base vertical bar will take up 70% of vertical space
+                           ) 
+cnv.plot_merged_remixt_cn(ax2, merged,  # add CN (major and minor) to an Axes
+                          chromosome=chromosome, start=start, end=end, 
+                          set_yaxis=False  # inherit the y-axis ticks of the current Axes
+                         )
 
-ax2.set_xlim((start, end))
-ax2.set_ylim((-1, 6))
 
 fig.savefig(f'wgs_analysis/data/examples/example1.png')
 ```
