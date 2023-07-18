@@ -83,8 +83,8 @@ cnv.plot_merged_remixt_cn(ax2, merged,  # add CN (major and minor) to an Axes
                          )
 
 
-fig.savefig(f'wgs_analysis/data/examples/example1.png')
+fig.savefig(f'wgs_analysis/data/examples/example.vanilla_sv_cn_plot.png')
 ```
 
 Then you would get the following results: <br>
-![Example SV CN plot](https://github.com/soymintc/wgs_analysis/blob/master/wgs_analysis/data/examples/example1.png)
+![Example SV CN plot](https://github.com/soymintc/wgs_analysis/blob/master/wgs_analysis/data/examples/example.vanilla_sv_cn_plot.png)
