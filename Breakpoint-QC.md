@@ -87,4 +87,4 @@ fig.savefig(f'wgs_analysis/data/examples/example1.png')
 ```
 
 Then you would get the following results: <br>
-[Example SV CN plot](https://github.com/soymintc/wgs_analysis/tree/master/wgs_analysis/data/examples/example1.png)
+![Example SV CN plot](https://github.com/soymintc/wgs_analysis/blob/master/wgs_analysis/data/examples/example1.png)
