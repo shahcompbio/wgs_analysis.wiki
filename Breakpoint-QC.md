@@ -63,12 +63,12 @@ start, end = 99896321, 100589061
 margin = 100000
 start -= margin
 end += margin
-fig, axes = plt.subplots(2, 1,  # init fig and axes
+fig, axes = plt.subplots(3, 1,  # init fig and axes
                          figsize=(7, 5), 
-                         gridspec_kw={'height_ratios': [1, 5], 
+                         gridspec_kw={'height_ratios': [1, 5, 1], 
                                       'hspace':0.5})  
-ax1, ax2 = axes
-ax2.set_xlim((start, end))  # customize your region of view before plotting
+ax1, ax2, ax3 = axes
+ax2.set_xlim((start, end))
 ax2.set_ylim((-1, 6))
 
 general.add_cytobands_to_ax(ax1, chromosome, start, end,  # add cytobands to an Axes
