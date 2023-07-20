@@ -81,7 +81,9 @@ cnv.plot_merged_remixt_cn(ax2, merged,  # add CN (major and minor) to an Axes
                           chromosome=chromosome, start=start, end=end, 
                           set_yaxis=False  # inherit the y-axis ticks of the current Axes
                          )
-
+general.add_gene_annotations(ax3, chromosome, start, end, genes=None)  # add in gene plots
+# genes = None plots all genes in the region
+# genes = ['INVS', 'STX13', 'ERP44'] will plot a subset of the genes in the region
 
 fig.savefig(f'wgs_analysis/data/examples/example.vanilla_sv_cn_plot.png')
 ```
